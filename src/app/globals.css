@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+:root {
+  --background: #030712;
+  --foreground: #f9fafb;
+  --primary: #6366f1;
+  --primary-foreground: #ffffff;
+  --secondary: #1f2937;
+  --secondary-foreground: #f9fafb;
+  --card: #030712;
+  --card-foreground: #f9fafb;
+  --border: #1f2937;
+  --ring: #6366f1;
+  --glass: rgba(17, 24, 39, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.1);
+
+  /* Material Design 3 Architectural Tokens */
+  --md-primary: #000613;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #001f3f;
+  --md-on-primary-container: #6f88ad;
+  --md-secondary: #426900;
+  --md-secondary-container: #ADFF2F;
+  --md-surface: #f8f9fa;
+  --md-on-surface: #191c1d;
+  --md-on-surface-variant: #43474e;
+  --md-outline-variant: rgba(196, 198, 207, 0.3);
+  --md-surface-container-low: #f3f4f5;
+  --md-surface-container-lowest: #ffffff;
+
+  /* Freelancer Blueprint Variant Tokens (Synced with Client MD3) */
+  --fl-background: #f8f9fa;
+  --fl-surface: #f8f9fa;
+  --fl-surface-low: #f3f4f5;
+  --fl-surface-lowest: #ffffff;
+  --fl-surface-high: #e6e8ea;
+  --fl-surface-highest: #e0e3e5;
+  --fl-primary: #000613;
+  --fl-on-primary: #ffffff;
+  --fl-primary-container: #000b1c;
+  --fl-on-primary-container: #8396b8;
+  --fl-secondary: #426900;
+  --fl-secondary-container: #ADFF2F;
+  --fl-error: #ba1a1a;
+  --fl-on-surface: #191c1d;
+  --fl-on-surface-variant: #43474e;
+  --fl-outline: #75777e;
+  --fl-outline-variant: rgba(196, 198, 207, 0.3);
+  --fl-tertiary-container: #3f2a01;
+  --fl-on-tertiary-container: #b0915d;
+  --fl-success: #16a34a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  /* MD3 theme extensions */
+  --color-md-primary: var(--md-primary);
+  --color-md-on-primary: var(--md-on-primary);
+  --color-md-primary-container: var(--md-primary-container);
+  --color-md-on-primary-container: var(--md-on-primary-container);
+  --color-md-secondary: var(--md-secondary);
+  --color-md-secondary-container: var(--md-secondary-container);
+  --color-md-surface: var(--md-surface);
+  --color-md-on-surface: var(--md-on-surface);
+  --color-md-on-surface-variant: var(--md-on-surface-variant);
+  --color-md-outline-variant: var(--md-outline-variant);
+  --color-md-surface-container-low: var(--md-surface-container-low);
+  --color-md-surface-container-lowest: var(--md-surface-container-lowest);
+
+  /* FL Theme Integrations */
+  --color-fl-background: var(--fl-background);
+  --color-fl-surface: var(--fl-surface);
+  --color-fl-surface-low: var(--fl-surface-low);
+  --color-fl-surface-lowest: var(--fl-surface-lowest);
+  --color-fl-surface-high: var(--fl-surface-high);
+  --color-fl-surface-highest: var(--fl-surface-highest);
+  --color-fl-primary: var(--fl-primary);
+  --color-fl-on-primary: var(--fl-on-primary);
+  --color-fl-primary-container: var(--fl-primary-container);
+  --color-fl-on-primary-container: var(--fl-on-primary-container);
+  --color-fl-secondary-container: var(--fl-secondary-container);
+  --color-fl-secondary: var(--fl-secondary);
+  --color-fl-error: var(--fl-error);
+  --color-fl-on-surface: var(--fl-on-surface);
+  --color-fl-on-surface-variant: var(--fl-on-surface-variant);
+  --color-fl-outline: var(--fl-outline);
+  --color-fl-outline-variant: var(--fl-outline-variant);
+  --color-fl-tertiary-container: var(--fl-tertiary-container);
+  --color-fl-on-tertiary-container: var(--fl-on-tertiary-container);
+  --color-fl-success: var(--fl-success);
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  .glass {
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+  }
+  .ambient-shadow {
+    box-shadow: 0 12px 40px rgba(0, 31, 63, 0.04), 0 4px 12px rgba(0, 31, 63, 0.02);
+  }
+  .primary-gradient {
+    background: linear-gradient(135deg, #000613 0%, #000b1c 100%);
+  }
+  .freelancer-gradient {
+    background: linear-gradient(135deg, #000613 0%, #000b1c 100%);
+  }
+  .ghost-border {
+    outline: 1px solid rgba(196, 198, 206, 0.15);
+  }
+}
